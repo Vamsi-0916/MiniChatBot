@@ -2,22 +2,39 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>MiniChatbot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Chatbot</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="chat-container">
-    <div id="chatBox" class="chat-box"></div>
+  <div class="chatbot" id="chatbot">
+    <div class="chat-header">
+      <div class="chat-left">
+        <div class="chat-icon" id="chatIcon">
+          <img src="https://imgs.search.brave.com/1re9FIORJZgRz828oPNGQteWg__srNkRN0q5PaE9ECg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4t/aWNvbnMtcG5nLmZy/ZWVwaWsuY29tLzI1/Ni8xODMxMC8xODMx/MDgyNy5wbmc_c2Vt/dD1haXNfd2hpdGVf/bGFiZWw" alt="Bot" width="30" height="30">
+        </div>
+        <span class="chat-title">Mini Chatbot</span>
+      </div>
 
-    <form id="chatForm" autocomplete="off">
-      <input type="text" id="userInput" placeholder="Type your message..." required />
-      <button type="submit">Send</button>
-    </form>
+      <div class="chat-controls">
+        <button id="themeToggle" class="theme-toggle" title="Toggle dark/light">
+          <span class="sun">☀️</span>
+          <span class="moon">🌙</span>
+        </button>
+        <button id="clearChat" class="clear-chat" title="Clear chat">
+          🗑️
+        </button>
+      </div>
+    </div>
+
+    <div class="chat-body" id="chatBox"></div>
+
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Type your message..." autocomplete="off" />
+      <button id="sendBtn">Send</button>
+    </div>
   </div>
 
   <script src="script.js"></script>
 </body>
 </html>
-// trigger change for Git
-
